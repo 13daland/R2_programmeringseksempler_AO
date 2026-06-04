@@ -1,0 +1,14 @@
+# Temperatur i tekopp i grader celsius.
+# Tid i minutter.
+#
+# Kilde: Knut Skrindo
+#
+Tid;Temperatur
+0;81
+15;66
+30;54
+45;47
+60;41
+75;36
+90;33
+
